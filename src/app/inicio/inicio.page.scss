@@ -1,0 +1,22 @@
+.titulo{
+  text-align: center;
+}
+
+.container{
+  background-color: rgb(120, 143, 219);
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  display: flex;
+
+}
+
+.container .botao{
+  margin-top: 20%;
+}
+
+.but{
+  width: 150px;
+  height: 80px;
+  font-size: 20px;
+}

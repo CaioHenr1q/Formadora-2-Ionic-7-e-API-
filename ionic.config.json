@@ -1,0 +1,7 @@
+{
+  "name": "testeava",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
